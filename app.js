@@ -1,5 +1,5 @@
-// This line loads the variables from your .env file
 require('dotenv').config();
+console.log("MongoDB URI:", process.env.MONGODB_URI);
 
 const express = require('express');
 const mongoose = require('mongoose');
